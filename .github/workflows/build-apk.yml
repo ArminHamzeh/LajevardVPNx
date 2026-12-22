@@ -27,6 +27,7 @@ jobs:
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-35" "build-tools;35.0.0" > /dev/null
       - name: Xray library
         run: |
+          mkdir -p app/libs
           curl -fsSL --retry 3 -o app/libs/libv2ray.aar "https://github.com/2dust/AndroidLibXrayLite/releases/download/$AAR_VERSION/libv2ray.aar"
           echo "$AAR_SHA256  app/libs/libv2ray.aar" | sha256sum -c -
       - name: Test and build debug APK
