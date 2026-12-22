@@ -1,0 +1,9 @@
+.gradle/
+build/
+app/build/
+app/libs/*.aar
+local.properties
+.idea/
+*.jks
+*.keystore
+KEYSTORE_BASE64.txt
